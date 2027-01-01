@@ -17,7 +17,7 @@ cask "skillkeeper" do
     strategy :sparkle
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "SkillKeeper.app"
 

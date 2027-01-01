@@ -11,4 +11,4 @@ brew tap inBuro/apps
 brew install --cask skillkeeper
 ```
 
-Requires macOS 13 Ventura or later. The cask downloads the notarized disk image from [inBuro/skillkeeper-releases](https://github.com/inBuro/skillkeeper-releases); the app then keeps itself up to date via Sparkle.
+Requires macOS 14 Sonoma or later. The cask downloads the notarized disk image from [inBuro/skillkeeper-releases](https://github.com/inBuro/skillkeeper-releases); the app then keeps itself up to date via Sparkle.
